@@ -4,8 +4,28 @@ import json
 
 
 def main():
-    test = get_route("Watertown, NY", "Plattsburgh, NY")
-    print(test.get("routes"))
+    running = True
+    with open("data.json", "r", encoding="utf-8") as file:
+        data = json.load(file)
+    data = [data]
+    while running:
+        print("Enter First Location:")
+        location1 = input()
+        print("Enter Second Location")
+        location2 = input()
+        route = get_route(location1, location2)
+        route["Connecting"] = [location1, location2]
+
+        data.append(route)
+        print("To continue, press Enter. To quit, type q then hit Enter")
+        
+        if input() == "q":
+            running = False
+            with open("data.json", "w") as file:
+                json.dump(data, file, indent=4)
+            
+                
+        
 
 
 """
@@ -28,8 +48,7 @@ def get_route(origin: str, destination: str) -> dict:
             # description: returns primary road traveled
         "X-Goog-FieldMask": (
             "routes.duration,routes.distanceMeters,"
-            "routes.description,"
-            "routes.legs.steps.navigationInstruction"
+            "routes.description"
         ),
     }
     body = {
