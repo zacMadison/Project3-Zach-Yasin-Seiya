@@ -4,7 +4,7 @@ import json
 
 
 def main():
-    test = get_route("New York, NY", "Omaha, NE")
+    test = get_route("Watertown, NY", "Plattsburgh, NY")
     print(test.get("routes"))
 
 
@@ -28,7 +28,8 @@ def get_route(origin: str, destination: str) -> dict:
             # description: returns primary road traveled
         "X-Goog-FieldMask": (
             "routes.duration,routes.distanceMeters,"
-            "routes.description"
+            "routes.description,"
+            "routes.legs.steps.navigationInstruction"
         ),
     }
     body = {
