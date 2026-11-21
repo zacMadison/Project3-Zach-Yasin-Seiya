@@ -39,7 +39,7 @@ def main():
             FORMAT: City, State Abbreviation (IE: Kearney, NE)
 """
 def get_route(origin: str, destination: str) -> dict:
-    API_KEY = "AIzaSyDc18ypE5Y-AI2Yvp3IMtR8cT19P1vKQhg"
+    API_KEY = "nu-uh"
     URL = "https://routes.googleapis.com/directions/v2:computeRoutes"
     headers = {
         "Content-Type": "application/json",

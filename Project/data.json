@@ -1,3 +1,1096 @@
 [
-    
+    [
+        {
+            "routes": [
+                {
+                    "distanceMeters": 119972,
+                    "duration": "4475s",
+                    "description": "I-90 E and I-490 E"
+                }
+            ],
+            "Connecting": [
+                "Buffalo, NY",
+                "Rochester, NY"
+            ]
+        },
+        {
+            "routes": [
+                {
+                    "distanceMeters": 140749,
+                    "duration": "5059s",
+                    "description": "I-90 W"
+                }
+            ],
+            "Connecting": [
+                "Syracuse, NY",
+                "Rochester, NY"
+            ]
+        },
+        {
+            "routes": [
+                {
+                    "distanceMeters": 234342,
+                    "duration": "8057s",
+                    "description": "I-90 E"
+                }
+            ],
+            "Connecting": [
+                "Syracuse, NY",
+                "Albany, NY"
+            ]
+        },
+        {
+            "routes": [
+                {
+                    "distanceMeters": 206442,
+                    "duration": "7044s",
+                    "description": "I-87 S"
+                }
+            ],
+            "Connecting": [
+                "Plattsburgh, NY",
+                "Saratoga springs, NY"
+            ]
+        },
+        {
+            "routes": [
+                {
+                    "distanceMeters": 106906,
+                    "duration": "5654s",
+                    "description": "Palisades Interstate Pkwy S"
+                }
+            ],
+            "Connecting": [
+                "Newburgh, NY",
+                "New York City, NY"
+            ]
+        },
+        {
+            "routes": [
+                {
+                    "distanceMeters": 152348,
+                    "duration": "6450s",
+                    "description": "NY-37 E"
+                }
+            ],
+            "Connecting": [
+                "Watertown, NY",
+                "Massena, NY"
+            ]
+        },
+        {
+            "routes": [
+                {
+                    "distanceMeters": 132662,
+                    "duration": "5952s",
+                    "description": "Military Turnpike"
+                }
+            ],
+            "Connecting": [
+                "Massena, NY",
+                "Plattsburgh, NY"
+            ]
+        },
+        {
+            "routes": [
+                {
+                    "distanceMeters": 112118,
+                    "duration": "4087s",
+                    "description": "I-81 S"
+                }
+            ],
+            "Connecting": [
+                "Watertown, NY",
+                "Syracuse, NY"
+            ]
+        },
+        {
+            "routes": [
+                {
+                    "distanceMeters": 69386,
+                    "duration": "2631s",
+                    "description": "I-81 N"
+                }
+            ],
+            "Connecting": [
+                "Binghamton, NY",
+                "Cortland, NY"
+            ]
+        },
+        {
+            "routes": [
+                {
+                    "distanceMeters": 53847,
+                    "duration": "2140s",
+                    "description": "I-81 N"
+                }
+            ],
+            "Connecting": [
+                "Cortland, NY",
+                "Syracuse, NY"
+            ]
+        },
+        {
+            "routes": [
+                {
+                    "distanceMeters": 324324,
+                    "duration": "12281s",
+                    "description": "I-86"
+                }
+            ],
+            "Connecting": [
+                "Binghamton, NY",
+                "Buffalo, NY"
+            ]
+        },
+        {
+            "routes": [
+                {
+                    "distanceMeters": 357443,
+                    "duration": "12336s",
+                    "description": "I-86"
+                }
+            ],
+            "Connecting": [
+                "Binghamton, NY",
+                "Jamestown, NY"
+            ]
+        },
+        {
+            "routes": [
+                {
+                    "distanceMeters": 200878,
+                    "duration": "7035s",
+                    "description": "I-86 E"
+                }
+            ],
+            "Connecting": [
+                "Dansville, NY",
+                "Binghamton, NY"
+            ]
+        },
+        {
+            "routes": [
+                {
+                    "distanceMeters": 85630,
+                    "duration": "3325s",
+                    "description": "I-390 N"
+                }
+            ],
+            "Connecting": [
+                "Dansville, NY",
+                "Rochester, NY"
+            ]
+        },
+        {
+            "routes": [
+                {
+                    "distanceMeters": 123677,
+                    "duration": "5495s",
+                    "description": "US-20A W"
+                }
+            ],
+            "Connecting": [
+                "Dansville, NY",
+                "Buffalo, NY"
+            ]
+        },
+        {
+            "routes": [
+                {
+                    "distanceMeters": 187367,
+                    "duration": "6766s",
+                    "description": "I-86 W"
+                }
+            ],
+            "Connecting": [
+                "Dansville, NY",
+                "Jamestown, NY"
+            ]
+        },
+        {
+            "routes": [
+                {
+                    "distanceMeters": 143633,
+                    "duration": "5277s",
+                    "description": "I-87 N"
+                }
+            ],
+            "Connecting": [
+                "Newburgh, NY",
+                "Albany, NY"
+            ]
+        },
+        {
+            "routes": [
+                {
+                    "distanceMeters": 54200,
+                    "duration": "3251s",
+                    "description": "I-495 W"
+                }
+            ],
+            "Connecting": [
+                "Levitown, NY",
+                "New York City, NY"
+            ]
+        },
+        {
+            "routes": [
+                {
+                    "distanceMeters": 226087,
+                    "duration": "7930s",
+                    "description": "I-88 W"
+                }
+            ],
+            "Connecting": [
+                "Albany, NY",
+                "Binghamton, NY"
+            ]
+        },
+        {
+            "routes": [
+                {
+                    "distanceMeters": 149311,
+                    "duration": "6317s",
+                    "description": "I-78 E"
+                }
+            ],
+            "Connecting": [
+                "Allentown, PA",
+                "New York City, NY"
+            ]
+        },
+        {
+            "routes": [
+                {
+                    "distanceMeters": 151417,
+                    "duration": "6200s",
+                    "description": "I-95 N"
+                }
+            ],
+            "Connecting": [
+                "Philadelphia, PA",
+                "New York City, NY"
+            ]
+        },
+        {
+            "routes": [
+                {
+                    "distanceMeters": 97220,
+                    "duration": "3621s",
+                    "description": "I-81 N"
+                }
+            ],
+            "Connecting": [
+                "Scranton, PA ",
+                "Binghamton, NY"
+            ]
+        },
+        {
+            "routes": [
+                {
+                    "distanceMeters": 289497,
+                    "duration": "10005s",
+                    "description": "I-84 E and I-87 N"
+                }
+            ],
+            "Connecting": [
+                "Scranton, PA",
+                "Albany, NY"
+            ]
+        },
+        {
+            "routes": [
+                {
+                    "distanceMeters": 78548,
+                    "duration": "3555s",
+                    "description": "I-86 E"
+                }
+            ],
+            "Connecting": [
+                "Erie, PA",
+                "Jamestown, NY"
+            ]
+        },
+        {
+            "routes": [
+                {
+                    "distanceMeters": 198570,
+                    "duration": "6669s",
+                    "description": "I-99"
+                }
+            ],
+            "Connecting": [
+                "Williamsport, PA",
+                "Dansville, NY"
+            ]
+        },
+        {
+            "routes": [
+                {
+                    "distanceMeters": 191256,
+                    "duration": "8079s",
+                    "description": "PA-14 N and I-86 E"
+                }
+            ],
+            "Connecting": [
+                "Williamsport, PA",
+                "Binghamton, NY"
+            ]
+        },
+        {
+            "routes": [
+                {
+                    "distanceMeters": 101643,
+                    "duration": "4396s",
+                    "description": "I-476 N"
+                }
+            ],
+            "Connecting": [
+                "Philadelphia, PA",
+                "Allentown, PA"
+            ]
+        },
+        {
+            "routes": [
+                {
+                    "distanceMeters": 40969,
+                    "duration": "2060s",
+                    "description": "I-83 S"
+                }
+            ],
+            "Connecting": [
+                "Harrisburg, PA",
+                "York, PA"
+            ]
+        },
+        {
+            "routes": [
+                {
+                    "distanceMeters": 70498,
+                    "duration": "2974s",
+                    "description": "I-99 N"
+                }
+            ],
+            "Connecting": [
+                "Altoona, PA ",
+                "State College, PA"
+            ]
+        },
+        {
+            "routes": [
+                {
+                    "distanceMeters": 140812,
+                    "duration": "5657s",
+                    "description": "US-322 E"
+                }
+            ],
+            "Connecting": [
+                "State College, PA",
+                "Harrisburg, PA"
+            ]
+        },
+        {
+            "routes": [
+                {
+                    "distanceMeters": 149165,
+                    "duration": "6060s",
+                    "description": "I-76 W"
+                }
+            ],
+            "Connecting": [
+                "Norristown, PA",
+                "Harrisburg, PA"
+            ]
+        },
+        {
+            "routes": [
+                {
+                    "distanceMeters": 80123,
+                    "duration": "3574s",
+                    "description": "I-476 N"
+                }
+            ],
+            "Connecting": [
+                "Norristown, PA",
+                "Allentown, PA"
+            ]
+        },
+        {
+            "routes": [
+                {
+                    "distanceMeters": 32474,
+                    "duration": "2114s",
+                    "description": "I-76 W"
+                }
+            ],
+            "Connecting": [
+                "Philadelphia, PA",
+                "Norristown, PA"
+            ]
+        },
+        {
+            "routes": [
+                {
+                    "distanceMeters": 198631,
+                    "duration": "7140s",
+                    "description": "I-81 S"
+                }
+            ],
+            "Connecting": [
+                "Scranton, PA",
+                "Harrisburg, PA "
+            ]
+        },
+        {
+            "routes": [
+                {
+                    "distanceMeters": 32056,
+                    "duration": "1578s",
+                    "description": "I-81 S"
+                }
+            ],
+            "Connecting": [
+                "Scranton, PA",
+                "Wilkes-Barre, PA"
+            ]
+        },
+        {
+            "routes": [
+                {
+                    "distanceMeters": 212864,
+                    "duration": "7865s",
+                    "description": "I-80 W"
+                }
+            ],
+            "Connecting": [
+                "Wilkes-Barre, PA",
+                "State College, PA"
+            ]
+        },
+        {
+            "routes": [
+                {
+                    "distanceMeters": 122378,
+                    "duration": "4787s",
+                    "description": "I-476 S"
+                }
+            ],
+            "Connecting": [
+                "Scranton, PA",
+                "Allentown, PA"
+            ]
+        },
+        {
+            "routes": [
+                {
+                    "distanceMeters": 110981,
+                    "duration": "5141s",
+                    "description": "PA-118 E"
+                }
+            ],
+            "Connecting": [
+                "Williamsport, PA",
+                "Wilkes-Barre, PA"
+            ]
+        },
+        {
+            "routes": [
+                {
+                    "distanceMeters": 101085,
+                    "duration": "4082s",
+                    "description": "US-220 S"
+                }
+            ],
+            "Connecting": [
+                "Williamsport, PA",
+                "State College, PA"
+            ]
+        },
+        {
+            "routes": [
+                {
+                    "distanceMeters": 85395,
+                    "duration": "3563s",
+                    "description": "I-79 S"
+                }
+            ],
+            "Connecting": [
+                "New Castle, PA",
+                "Pittsburgh, PA"
+            ]
+        },
+        {
+            "routes": [
+                {
+                    "distanceMeters": 171686,
+                    "duration": "6276s",
+                    "description": "I-76 W"
+                }
+            ],
+            "Connecting": [
+                "Bedford, PA",
+                "Pittsburgh, PA"
+            ]
+        },
+        {
+            "routes": [
+                {
+                    "distanceMeters": 63244,
+                    "duration": "2434s",
+                    "description": "I-99 N"
+                }
+            ],
+            "Connecting": [
+                "Bedford, PA",
+                "Altoona, PA"
+            ]
+        },
+        {
+            "routes": [
+                {
+                    "distanceMeters": 164861,
+                    "duration": "6263s",
+                    "description": "I-76 E"
+                }
+            ],
+            "Connecting": [
+                "Bedford, PA",
+                "Harrisburg, PA"
+            ]
+        },
+        {
+            "routes": [
+                {
+                    "distanceMeters": 143604,
+                    "duration": "5711s",
+                    "description": "I-79 N"
+                }
+            ],
+            "Connecting": [
+                "New Castle, PA",
+                "Erie, PA"
+            ]
+        },
+        {
+            "routes": [
+                {
+                    "distanceMeters": 254607,
+                    "duration": "10124s",
+                    "description": "I-80 E"
+                }
+            ],
+            "Connecting": [
+                "New Castle, PA",
+                "State College, PA"
+            ]
+        },
+        {
+            "routes": [
+                {
+                    "distanceMeters": 6220,
+                    "duration": "1073s",
+                    "description": "I-78 E"
+                }
+            ],
+            "Connecting": [
+                "Jersey City, NJ",
+                "New York City, NY"
+            ]
+        },
+        {
+            "routes": [
+                {
+                    "distanceMeters": 130882,
+                    "duration": "5147s",
+                    "description": "I-78 W"
+                }
+            ],
+            "Connecting": [
+                "Newark, NJ",
+                "Allentown, PA"
+            ]
+        },
+        {
+            "routes": [
+                {
+                    "distanceMeters": 136479,
+                    "duration": "5204s",
+                    "description": "I-95 S"
+                }
+            ],
+            "Connecting": [
+                "Newark, NJ",
+                "Philadelphia, PA"
+            ]
+        },
+        {
+            "routes": [
+                {
+                    "distanceMeters": 178743,
+                    "duration": "6804s",
+                    "description": "I-80 W"
+                }
+            ],
+            "Connecting": [
+                "Newark, NJ",
+                "Scranton, PA"
+            ]
+        },
+        {
+            "routes": [
+                {
+                    "distanceMeters": 53741,
+                    "duration": "2406s",
+                    "description": "I-95 S"
+                }
+            ],
+            "Connecting": [
+                "Trenton, NJ",
+                "Philadelphia, PA"
+            ]
+        },
+        {
+            "routes": [
+                {
+                    "distanceMeters": 99300,
+                    "duration": "3910s",
+                    "description": "Atlantic City Expy W"
+                }
+            ],
+            "Connecting": [
+                "Atlantic City, NJ",
+                "Philadelphia, PA"
+            ]
+        },
+        {
+            "routes": [
+                {
+                    "distanceMeters": 20886,
+                    "duration": "1273s",
+                    "description": "I-676 N"
+                }
+            ],
+            "Connecting": [
+                "Woodbury, NJ",
+                "Philadelphia, PA"
+            ]
+        },
+        {
+            "routes": [
+                {
+                    "distanceMeters": 125395,
+                    "duration": "5054s",
+                    "description": "I-80 W and I-380 N"
+                }
+            ],
+            "Connecting": [
+                "Newton, NJ",
+                "Scranton, PA"
+            ]
+        },
+        {
+            "routes": [
+                {
+                    "distanceMeters": 31671,
+                    "duration": "1705s",
+                    "description": "US-22 W"
+                }
+            ],
+            "Connecting": [
+                "Phillipsburg, NJ",
+                "Allentown, PA"
+            ]
+        },
+        {
+            "routes": [
+                {
+                    "distanceMeters": 78595,
+                    "duration": "3167s",
+                    "description": "Atlantic City Expy W"
+                }
+            ],
+            "Connecting": [
+                "Mays Landing, NJ",
+                "Philadelphia, PA"
+            ]
+        },
+        {
+            "routes": [
+                {
+                    "distanceMeters": 63848,
+                    "duration": "2653s",
+                    "description": "NJ-55 N"
+                }
+            ],
+            "Connecting": [
+                "Vineland, NJ",
+                "Philadelphia, PA"
+            ]
+        },
+        {
+            "routes": [
+                {
+                    "distanceMeters": 29790,
+                    "duration": "2577s",
+                    "description": "I-95 S"
+                }
+            ],
+            "Connecting": [
+                "Hackensack, NJ",
+                "New York City, NY"
+            ]
+        },
+        {
+            "routes": [
+                {
+                    "distanceMeters": 214521,
+                    "duration": "7631s",
+                    "description": "I-87 N"
+                }
+            ],
+            "Connecting": [
+                "Hackensack, NJ",
+                "Albany, NY"
+            ]
+        },
+        {
+            "routes": [
+                {
+                    "distanceMeters": 188335,
+                    "duration": "6958s",
+                    "description": "I-80 W"
+                }
+            ],
+            "Connecting": [
+                "Hackensack, NJ",
+                "Scranton, PA"
+            ]
+        },
+        {
+            "routes": [
+                {
+                    "distanceMeters": 18392,
+                    "duration": "1381s",
+                    "description": "I-78 E"
+                }
+            ],
+            "Connecting": [
+                "Newark, NJ",
+                "Jersey City, NJ"
+            ]
+        },
+        {
+            "routes": [
+                {
+                    "distanceMeters": 93106,
+                    "duration": "3714s",
+                    "description": "I-95 N"
+                }
+            ],
+            "Connecting": [
+                "Trenton, NJ",
+                "Newark, NJ"
+            ]
+        },
+        {
+            "routes": [
+                {
+                    "distanceMeters": 102278,
+                    "duration": "4121s",
+                    "description": "I-95 N"
+                }
+            ],
+            "Connecting": [
+                "Trenton, NJ",
+                "Jersey City, NJ"
+            ]
+        },
+        {
+            "routes": [
+                {
+                    "distanceMeters": 77359,
+                    "duration": "3123s",
+                    "description": "Garden State Pkwy S"
+                }
+            ],
+            "Connecting": [
+                "Atlantic City, NJ",
+                "Cape May, NJ"
+            ]
+        },
+        {
+            "routes": [
+                {
+                    "distanceMeters": 67556,
+                    "duration": "2662s",
+                    "description": "I-295 N"
+                }
+            ],
+            "Connecting": [
+                "Woodbury, NJ",
+                "Trenton, NJ "
+            ]
+        },
+        {
+            "routes": [
+                {
+                    "distanceMeters": 90122,
+                    "duration": "3261s",
+                    "description": "Atlantic City Expy E"
+                }
+            ],
+            "Connecting": [
+                "Woodbury, NJ",
+                "Atlantic City, NJ"
+            ]
+        },
+        {
+            "routes": [
+                {
+                    "distanceMeters": 47284,
+                    "duration": "1982s",
+                    "description": "NJ-55 N"
+                }
+            ],
+            "Connecting": [
+                "Vineland, NJ",
+                "Woodbury, NJ"
+            ]
+        },
+        {
+            "routes": [
+                {
+                    "distanceMeters": 75755,
+                    "duration": "3651s",
+                    "description": "Garden State Pkwy S"
+                }
+            ],
+            "Connecting": [
+                "Vineland, NJ",
+                "Cape May, NJ"
+            ]
+        },
+        {
+            "routes": [
+                {
+                    "distanceMeters": 28180,
+                    "duration": "1764s",
+                    "description": "W Landis Ave and US-40 E"
+                }
+            ],
+            "Connecting": [
+                "Vineland, NJ",
+                "Mays Landing, NJ"
+            ]
+        },
+        {
+            "routes": [
+                {
+                    "distanceMeters": 77698,
+                    "duration": "3627s",
+                    "description": "I-80 E and I-280 E"
+                }
+            ],
+            "Connecting": [
+                "Newton, NJ",
+                "Newark, NJ"
+            ]
+        },
+        {
+            "routes": [
+                {
+                    "distanceMeters": 89043,
+                    "duration": "4344s",
+                    "description": "I-80 E and I-280 E"
+                }
+            ],
+            "Connecting": [
+                "Newton, NJ",
+                "Jersey City, NJ"
+            ]
+        },
+        {
+            "routes": [
+                {
+                    "distanceMeters": 116989,
+                    "duration": "6280s",
+                    "description": "US-206 S"
+                }
+            ],
+            "Connecting": [
+                "Newton, NJ",
+                "Trenton, NJ"
+            ]
+        },
+        {
+            "routes": [
+                {
+                    "distanceMeters": 56141,
+                    "duration": "3244s",
+                    "description": "NJ-29 and NJ-29 S"
+                }
+            ],
+            "Connecting": [
+                "Milford, NJ",
+                "Trenton, NJ"
+            ]
+        },
+        {
+            "routes": [
+                {
+                    "distanceMeters": 76136,
+                    "duration": "4273s",
+                    "description": "County Road 519"
+                }
+            ],
+            "Connecting": [
+                "Milford, NJ",
+                "Newton, NJ"
+            ]
+        },
+        {
+            "routes": [
+                {
+                    "distanceMeters": 89692,
+                    "duration": "3680s",
+                    "description": "I-78 E"
+                }
+            ],
+            "Connecting": [
+                "Milford, NJ",
+                "Newark, NJ"
+            ]
+        },
+        {
+            "routes": [
+                {
+                    "distanceMeters": 21792,
+                    "duration": "1384s",
+                    "description": "County Road 519"
+                }
+            ],
+            "Connecting": [
+                "Phillipsburg, NJ",
+                "Milford, NJ"
+            ]
+        },
+        {
+            "routes": [
+                {
+                    "distanceMeters": 59932,
+                    "duration": "3275s",
+                    "description": "County Road 519"
+                }
+            ],
+            "Connecting": [
+                "Phillipsburg, NJ",
+                "Newton, NJ"
+            ]
+        },
+        {
+            "routes": [
+                {
+                    "distanceMeters": 95241,
+                    "duration": "3783s",
+                    "description": "I-78 E"
+                }
+            ],
+            "Connecting": [
+                "Phillipsburg, NJ",
+                "Newark, NJ"
+            ]
+        },
+        {
+            "routes": [
+                {
+                    "distanceMeters": 103916,
+                    "duration": "3814s",
+                    "description": "Garden State Pkwy S"
+                }
+            ],
+            "Connecting": [
+                "Lakewood, NJ",
+                "Atlantic City, NJ"
+            ]
+        },
+        {
+            "routes": [
+                {
+                    "distanceMeters": 60023,
+                    "duration": "2649s",
+                    "description": "I-195 W"
+                }
+            ],
+            "Connecting": [
+                "Lakewood, NJ",
+                "Trenton, NJ"
+            ]
+        },
+        {
+            "routes": [
+                {
+                    "distanceMeters": 96234,
+                    "duration": "3870s",
+                    "description": "Garden State Pkwy N"
+                }
+            ],
+            "Connecting": [
+                "Lakewood, NJ",
+                "Newark, NJ"
+            ]
+        },
+        {
+            "routes": [
+                {
+                    "distanceMeters": 29866,
+                    "duration": "1850s",
+                    "description": "I-95 S"
+                }
+            ],
+            "Connecting": [
+                "Hackensack, NJ",
+                "Newark, NJ"
+            ]
+        },
+        {
+            "routes": [
+                {
+                    "distanceMeters": 26238,
+                    "duration": "2133s",
+                    "description": "I-95 S"
+                }
+            ],
+            "Connecting": [
+                "Hackensack, NJ",
+                "Jersey City, NJ"
+            ]
+        },
+        {
+            "routes": [
+                {
+                    "distanceMeters": 86808,
+                    "duration": "3732s",
+                    "description": "I-80 W"
+                }
+            ],
+            "Connecting": [
+                "Hackensack, NJ",
+                "Newton, NJ"
+            ]
+        }
+    ],
+    {
+        "routes": [
+            {
+                "distanceMeters": 55157,
+                "duration": "2438s",
+                "description": "I-87 S"
+            }
+        ],
+        "Connecting": [
+            "Saratoga Springs, NY",
+            "Albany, NY"
+        ]
+    }
 ]
