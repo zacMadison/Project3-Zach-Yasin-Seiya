@@ -40,8 +40,8 @@ def create_nodes(cities):
 Creates edges between nodes based on the data in data.json, which is populated via data from the Google Maps API
 Edge Class:
     name: The name of the edge (description from the Google Maps API)       STR
-  | start_node: The starting node of the edge                               NODE
-  | end_node: The ending node of the edge                                   NODE
+  | location_one: The starting node of the edge                               NODE
+  | location_two: The ending node of the edge                                   NODE
   -> These are interchangeable, for our purposes
   | distance_time: The duration of the route                                STR (needs to change if used)
   | distance: The distance of the route in meters                           INT
@@ -57,8 +57,8 @@ def create_edges(nodes):
     # Iterate through each edge in the data and create an Edge object, filling from JSON data
     for edge in data:
         edges.append(Edges.Edge(name=edge["routes"][0]["description"],
-                                 start_node=nodes[edge["Connecting"][0].strip()],
-                                 end_node=nodes[edge["Connecting"][1].strip()],
+                                 location_one=nodes[edge["Connecting"][0].strip()],
+                                 location_two=nodes[edge["Connecting"][1].strip()],
                                  distance_time=edge["routes"][0]["duration"], distance=edge["routes"][0]["distanceMeters"]))
 
         # connect the edge to both nodes, making edges accessible from respective nodes.
@@ -66,7 +66,6 @@ def create_edges(nodes):
         node.set_connected_edges(node.get_connected_edges() + [edges[-1]])
         node = nodes[edge["Connecting"][1].strip()]
         node.set_connected_edges(node.get_connected_edges() + [edges[-1]])
-
 
 
 
