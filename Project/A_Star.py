@@ -8,10 +8,12 @@ METERS_PER_MILE = 1609.344
 
 class A_Star:
     def __init__(self, nodes, heuristics=None):
+
         self._nodes = nodes
         self._heuristics = heuristics
 
     def search(self, start, goal):
+
         start_node = self._nodes[start]
         goal_node = self._nodes[goal]
         if start_node is goal_node:
