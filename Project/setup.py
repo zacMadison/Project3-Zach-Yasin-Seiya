@@ -32,8 +32,11 @@ Node Class:
 """
 def create_nodes(cities):
     nodes = {}
+    with open("heuristics.json", "r") as heuristic_file:
+        heuristic_data = json.load(heuristic_file)
     for city in cities:
-        nodes[city] = Node.Node(name=city)
+        city_heuristic = heuristic_data.get(city, {})
+        nodes[city] = Node.Node(name=city, heuristics=city_heuristic)
     return nodes
 
 """

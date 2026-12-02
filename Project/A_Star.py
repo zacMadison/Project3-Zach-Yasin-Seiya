@@ -33,7 +33,7 @@ class A_Star:
                 while node in parents:
                     node = parents[node]
                     path.append(node.get_name())
-                return path[::-1], distance
+                return path[::-1], round(distance / METERS_PER_MILE, 2)
 
             for edge in node.get_connected_edges():
                 neighbor = edge.traverse(node)
