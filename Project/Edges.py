@@ -33,10 +33,10 @@ class Edge:
         return self._location_two
 
     def get_distance_time(self):
-        return self._distance_time
+        return float(self._distance_time.removesuffix("s"))
 
     def get_distance(self):
-        return self._distance
+        return float(self._distance)
 
     # Setters for the edge's attributes
     def set_name(self, name):

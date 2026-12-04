@@ -13,19 +13,20 @@ Use: The following code was written by claude to make a UI to allow the user to 
 ###
 '''
 
+MODES = {
+    "distance": ("Shortest distance", "miles"),
+    "time": ("Shortest time", "hours"),
+}
+
 class RouteFinderUI(ttk.Frame):
-    def __init__(self, master, cities, find_route):
-        """
-        cities:     list of city names shown in both dropdowns.
-        find_route: function(start, destination) that runs your A* and returns
-                    (path, total_cost, roads).
-        """
+    def __init__(self, master, cities, route):
         super().__init__(master, padding=16)
         self.cities = list(cities)
-        self.find_route = find_route
+        self.find_route = route
 
         self.start_var = tk.StringVar()
         self.dest_var = tk.StringVar()
+        self.mode_var = tk.StringVar(value="distance")
         self.status_var = tk.StringVar(value="Choose a start and destination.")
 
         self._build_widgets()
@@ -52,6 +53,14 @@ class RouteFinderUI(ttk.Frame):
         ttk.Combobox(
             inputs, textvariable=self.dest_var, values=self.cities, state="readonly"
         ).grid(row=1, column=1, sticky="ew", padx=(8, 0), pady=4)
+
+        ttk.Label(inputs, text="Search by:").grid(row=2, column=0, sticky="w", pady=4)
+        mode_frame = ttk.Frame(inputs)
+        mode_frame.grid(row=2, column=1, sticky="w", padx=(8, 0), pady=4)
+        for value, (label, _unit) in MODES.items():
+            ttk.Radiobutton(
+                mode_frame, text=label, value=value, variable=self.mode_var
+            ).pack(side="left", padx=(0, 16))
 
         # Buttons
         buttons = ttk.Frame(self)
@@ -94,6 +103,8 @@ class RouteFinderUI(ttk.Frame):
     # ----------------------------------------------------------------- actions
     def run(self):
         start, dest = self.start_var.get(), self.dest_var.get()
+        mode = self.mode_var.get()
+        mode_label, unit = MODES[mode]
 
         if not start or not dest:
             messagebox.showwarning("Missing input", "Pick both a start and a destination.")
@@ -103,7 +114,7 @@ class RouteFinderUI(ttk.Frame):
             return
 
         try:
-            result = self.find_route(start, dest)
+            result = self.find_route(start, dest, mode)
         except Exception as exc:  # show errors from your algorithm instead of crashing
             messagebox.showerror("Error", f"The route search failed:\n{exc}")
             return
@@ -118,15 +129,18 @@ class RouteFinderUI(ttk.Frame):
         path, total = result[0], result[1]
         roads = result[2] if len(result) > 2 else []
         for i, city in enumerate(path):
-            # roads[i - 1] is the road used to reach this stop
-            road = roads[i - 1] if i > 0 and i - 1 < len(roads) else "-"
+            if i > 0 and i - 1 < len(roads):
+                road = roads[i - 1]
+            else:
+                road = "-"
             self.tree.insert("", "end", values=(i + 1, city, road))
 
-        total_text = f"{total:,}" if isinstance(total, (int, float)) else str(total)
+        total_text = f"{total:,.2f}" if isinstance(total, (int, float)) else str(total)
         self.summary_label.config(
-            text=f"{start} -> {dest}   |   Total cost: {total_text}   |   Stops: {len(path)}"
+            text=f"{start} -> {dest}   |   Total: {total_text} {unit}   |   "
+            f"Number of Cities: {len(path)}"
         )
-        self.status_var.set("Route found.")
+        self.status_var.set(f"Route found ({mode_label.lower()}).")
 
     def swap(self):
         start, dest = self.start_var.get(), self.dest_var.get()
@@ -136,6 +150,7 @@ class RouteFinderUI(ttk.Frame):
     def clear(self):
         self.start_var.set("")
         self.dest_var.set("")
+        self.mode_var.set("distance")
         self._clear_results()
         self.status_var.set("Choose a start and destination.")
 
@@ -145,12 +160,10 @@ class RouteFinderUI(ttk.Frame):
             self.tree.delete(item)
 
 
-
-
 if __name__ == "__main__":
 
-    def find_route(start, destination):
-        return a_star(setup.create_graph(), start, destination)
+    def find_route(start, destination, mode):
+        return a_star(setup.create_graph(), start, destination, mode)
 
     root = tk.Tk()
     root.title("Route Finder")
@@ -170,7 +183,7 @@ if __name__ == "__main__":
         "Cape May, NJ", "Atlantic City, NJ", "Woodbury, NJ",
         "Vineland, NJ", "Newton, NJ", "Milford, NJ", "Phillipsburg, NJ",
         "Lakewood, NJ", "Mays Landing, NJ", "Hackensack, NJ"],
-        find_route=find_route,
+        route=find_route,
     )
     root.mainloop()
 
