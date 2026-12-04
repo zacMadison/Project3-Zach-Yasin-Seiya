@@ -4,6 +4,9 @@ from A_Star import a_star
 import setup
 
 '''
+Class RouteFinderUI(ttk.Frame):
+    This class sets up the user interface for our algorithm and was written using AI.
+
 ###
 AI CODE
 Agent Name: Claude
@@ -162,7 +165,7 @@ class RouteFinderUI(ttk.Frame):
 
 if __name__ == "__main__":
 
-    def find_route(start, destination, mode):
+    def find_route(start:str, destination:str, mode:str) -> (list, int, list):
         return a_star(setup.create_graph(), start, destination, mode)
 
     root = tk.Tk()

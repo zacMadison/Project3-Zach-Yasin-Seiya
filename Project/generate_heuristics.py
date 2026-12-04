@@ -62,6 +62,6 @@ def HaversineFormula(lat1: float, lon1: float, lat2: float, long2: float) -> tup
 
 
 
-def SaveHeuristics(heuristics: dict, filename="heuristics.json"):
+def SaveHeuristics(heuristics: dict, filename:str="heuristics.json") -> None:
   with open(filename, "w") as file:
     json.dump(heuristics, file, indent=4)
