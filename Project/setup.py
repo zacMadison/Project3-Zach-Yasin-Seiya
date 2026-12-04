@@ -8,7 +8,7 @@ def create_graph():
         "New York City, NY", "Buffalo, NY", "Rochester, NY", "Albany, NY",
         "Syracuse, NY", "Jamestown, NY", "Newburgh, NY", "Plattsburgh, NY",
         "Watertown, NY", "Binghamton, NY", "Massena, NY", "Cortland, NY",
-        "Dansville, NY", "Saratoga springs, NY", "Levitown, NY",
+        "Dansville, NY", "Saratoga Springs, NY", "Levittown, NY",
         "Pittsburgh, PA", "Allentown, PA", "Philadelphia, PA", "York, PA",
         "Harrisburg, PA", "Altoona, PA", "State College, PA", "Norristown, PA",
         "Scranton, PA", "Williamsport, PA", "Erie, PA", "Wilkes-Barre, PA",

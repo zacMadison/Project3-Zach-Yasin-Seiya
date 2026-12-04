@@ -15,7 +15,11 @@ Use: The following code was written by claude to make a UI to allow the user to 
 
 class RouteFinderUI(ttk.Frame):
     def __init__(self, master, cities, find_route):
-
+        """
+        cities:     list of city names shown in both dropdowns.
+        find_route: function(start, destination) that runs your A* and returns
+                    (path, total_cost, roads).
+        """
         super().__init__(master, padding=16)
         self.cities = list(cities)
         self.find_route = find_route
@@ -68,12 +72,14 @@ class RouteFinderUI(ttk.Frame):
         self.summary_label.grid(row=0, column=0, columnspan=2, sticky="w", pady=(0, 6))
 
         self.tree = ttk.Treeview(
-            results, columns=("stop", "city"), show="headings", height=10
+            results, columns=("stop", "city", "road"), show="headings", height=10
         )
         self.tree.heading("stop", text="Stop #")
         self.tree.heading("city", text="Location")
+        self.tree.heading("road", text="Road Taken")
         self.tree.column("stop", width=70, anchor="center")
-        self.tree.column("city", width=300)
+        self.tree.column("city", width=200)
+        self.tree.column("road", width=150)
         self.tree.grid(row=1, column=0, sticky="nsew")
 
         scrollbar = ttk.Scrollbar(results, orient="vertical", command=self.tree.yview)
@@ -98,7 +104,7 @@ class RouteFinderUI(ttk.Frame):
 
         try:
             result = self.find_route(start, dest)
-        except Exception as exc:
+        except Exception as exc:  # show errors from your algorithm instead of crashing
             messagebox.showerror("Error", f"The route search failed:\n{exc}")
             return
 
@@ -110,12 +116,15 @@ class RouteFinderUI(ttk.Frame):
             return
 
         path, total = result[0], result[1]
+        roads = result[2] if len(result) > 2 else []
         for i, city in enumerate(path):
-            self.tree.insert("", "end", values=(i + 1, city))
+            # roads[i - 1] is the road used to reach this stop
+            road = roads[i - 1] if i > 0 and i - 1 < len(roads) else "-"
+            self.tree.insert("", "end", values=(i + 1, city, road))
 
         total_text = f"{total:,}" if isinstance(total, (int, float)) else str(total)
         self.summary_label.config(
-            text=f"{start} -> {dest}   |   Total cost: {total_text} Miles  |   Stops: {len(path)}"
+            text=f"{start} -> {dest}   |   Total cost: {total_text}   |   Stops: {len(path)}"
         )
         self.status_var.set("Route found.")
 
@@ -137,6 +146,7 @@ class RouteFinderUI(ttk.Frame):
 
 
 
+
 if __name__ == "__main__":
 
     def find_route(start, destination):
@@ -151,7 +161,7 @@ if __name__ == "__main__":
         cities=["New York City, NY", "Buffalo, NY", "Rochester, NY", "Albany, NY",
         "Syracuse, NY", "Jamestown, NY", "Newburgh, NY", "Plattsburgh, NY",
         "Watertown, NY", "Binghamton, NY", "Massena, NY", "Cortland, NY",
-        "Dansville, NY", "Saratoga springs, NY", "Levitown, NY",
+        "Dansville, NY", "Saratoga Springs, NY", "Levittown, NY",
         "Pittsburgh, PA", "Allentown, PA", "Philadelphia, PA", "York, PA",
         "Harrisburg, PA", "Altoona, PA", "State College, PA", "Norristown, PA",
         "Scranton, PA", "Williamsport, PA", "Erie, PA", "Wilkes-Barre, PA",

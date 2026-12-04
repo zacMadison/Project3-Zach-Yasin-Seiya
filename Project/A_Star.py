@@ -30,17 +30,19 @@ class A_Star:
                 continue
             if node is goal_node:
                 path = [node.get_name()]
+                road = []
                 while node in parents:
-                    node = parents[node]
+                    node, edge = parents[node]
                     path.append(node.get_name())
-                return path[::-1], round(distance / METERS_PER_MILE, 2)
+                    road.append(edge.get_name())
+                return path[::-1], round(distance / METERS_PER_MILE, 2), road[::-1]
 
             for edge in node.get_connected_edges():
                 neighbor = edge.traverse(node)
                 candidate = distance + edge.get_distance()
                 if candidate < distances.get(neighbor, math.inf):
                     distances[neighbor] = candidate
-                    parents[neighbor] = node
+                    parents[neighbor] = (node, edge)
                     priority = candidate + estimates[neighbor]
                     heapq.heappush(queue, (priority, next(order), candidate, neighbor))
 
