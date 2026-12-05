@@ -2,7 +2,11 @@ import json
 import Node
 import Edges
 
-
+"""
+Creates a list of city names that will be used to search JSON and fill out graph
+calls other functions to create nodes and edges
+Returns: A graph datastructure called "nodes" (was originally just a disctionary of nodes, but is made into a graph by create_edges())
+"""
 def create_graph():
     cities = [
         "New York City, NY", "Buffalo, NY", "Rochester, NY", "Albany, NY",
@@ -29,6 +33,11 @@ Iterates through the list of cities to create nodes for each city, returns as a 
 Node Class:
     name: The name of the node (city)                                       STR
     connected_edges: The list of edges connected to the node                LIST
+
+Args: 
+    cities: A list of city names for which to create nodes
+Returns:
+    A dictionary of Node objects
 """
 def create_nodes(cities):
     nodes = {}
@@ -40,7 +49,8 @@ def create_nodes(cities):
     return nodes
 
 """
-Creates edges between nodes based on the data in data.json, which is populated via data from the Google Maps API
+Creates edges between nodes based on the data in data.json, which is populated via data from the Google Maps API.
+These edges are placed into corresponding node class objects, effectively turning nodes into a graph
 Edge Class:
     name: The name of the edge (description from the Google Maps API)       STR
   | location_one: The starting node of the edge                               NODE
@@ -49,6 +59,11 @@ Edge Class:
   | distance_time: The duration of the route                                STR (needs to change if used)
   | distance: The distance of the route in meters                           INT
   -> Either works, so choose whichever seems better. Time is currently in string format, so distance is more convenient.
+
+Args:
+    nodes: A dictionary of node object representing cities
+Returns:
+    Nothing, but does change the passed in nodes dictionary
 """
 def create_edges(nodes):
     with open("data.json", "r") as file:

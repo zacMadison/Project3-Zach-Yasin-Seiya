@@ -2,7 +2,18 @@ import requests
 import json
  
 
-
+"""
+Programmed by Zach M.
+Main()
+    Interfaces with google API in order to obtain distance and time for traveling between each location
+    Creates a json, if not present, otherwise appends to data.json
+    To Use:
+        input [City], [State Abbreviation] twice to find connecting road and distance, press q when prompted to exit the program,
+            A call is made to get_route with the information provided
+            at this point the json file is created using the input cities
+    Args: None, but requires input from the terminal, and searches for an existing json in the same directory
+    Ret: None, bet generates a json file
+"""
 def main():
     running = True
     with open("data.json", "r", encoding="utf-8") as file:
